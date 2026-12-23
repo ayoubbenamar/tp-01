@@ -5,3 +5,12 @@ header{
     color: white;  
     border-radius: 1min;
 }
+
+footer{
+    width: 100vw;
+    height: 10vh;
+    background-color: #0b6fbf;
+    color: white;
+    border-radius: 1vmin;
+}
+
