@@ -1,4 +1,7 @@
 header{
-  background-color: #0b6fbf
-  
+    width: 100vw;
+    height: 12vh;
+    background-color: #0b6fbf;
+    color: white;  
+    border-radius: 1min;
 }
