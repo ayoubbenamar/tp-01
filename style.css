@@ -6,19 +6,21 @@ header{
     border-radius: 1min;
 }
 
+.hero{
+    width: 90vw;
+    height: 40vh;
+    background-color: #ffffff;
+    color: #0b6fbf;
+    border-radius: 2vmin;
+}
+
+
 footer{
     width: 100vw;
     height: 10vh;
     background-color: #0b6fbf;
     color: white;
     border-radius: 1vmin;
-}
-#hero{
-    width: 90vw;
-    height: 40vh;
-    background-color: #ffffff;
-    color: #0b6fbf;
-    border-radius: 2vmin;
 }
 
 
