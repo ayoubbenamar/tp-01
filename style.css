@@ -13,4 +13,12 @@ footer{
     color: white;
     border-radius: 1vmin;
 }
+#hero{
+    width: 90vw;
+    height: 40vh;
+    background-color: #ffffff;
+    color: #0b6fbf;
+    border-radius: 2vmin;
+}
+
 
